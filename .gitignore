@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+key.properties
+local.properties
+*.log
